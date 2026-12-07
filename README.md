@@ -1,20 +1,20 @@
 <!-- Profile README for @harini20070-cloud -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:241224%2C50:8F4975%2C100:EF93C4&height=210&section=header&text=Harini&fontSize=68&fontColor=FFFFFF&animation=fadeIn">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF1F7,50:F8BBD0,100:EF93C4&height=210&section=header&text=Harini&fontSize=68&fontColor=7C2850&animation=fadeIn" alt="Harini's pink profile banner" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:211C24%2C50:584657%2C100:B87899&height=210&section=header&text=Harini&fontSize=68&fontColor=FFFFFF&animation=fadeIn">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7F3F6,50:E8DDE5,100:C47C9D&height=210&section=header&text=Harini&fontSize=68&fontColor=4A3142&animation=fadeIn" alt="Harini's pink profile banner" width="100%">
 </picture>
 
 <div align="center">
 
 # Hey there, I'm Harini 👋
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=EF93C4&center=true&vCenter=true&width=620&lines=Welcome+to+my+GitHub;I%27m+starting+my+coding+journey;Learning+something+new+every+day" alt="Welcome to my GitHub; starting my coding journey; learning something new every day"></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=B87899&center=true&vCenter=true&width=620&lines=Welcome+to+my+GitHub;I%27m+starting+my+coding+journey;Learning+something+new+every+day" alt="Welcome to my GitHub; starting my coding journey; learning something new every day"></a>
 
 <br>
 
-<a href="https://github.com/harini20070-cloud"><img src="https://img.shields.io/github/followers/harini20070-cloud?label=Followers&style=for-the-badge&color=EF93C4&labelColor=2B1B27" alt="GitHub followers"></a>
-<a href="https://github.com/harini20070-cloud?tab=repositories"><img src="https://img.shields.io/github/stars/harini20070-cloud?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=F8BBD0&labelColor=2B1B27" alt="GitHub stars"></a>
-<img src="https://komarev.com/ghpvc/?username=harini20070-cloud&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile views">
+<a href="https://github.com/harini20070-cloud"><img src="https://img.shields.io/github/followers/harini20070-cloud?label=Followers&style=for-the-badge&color=C47C9D&labelColor=342A33" alt="GitHub followers"></a>
+<a href="https://github.com/harini20070-cloud?tab=repositories"><img src="https://img.shields.io/github/stars/harini20070-cloud?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=CBAFC0&labelColor=342A33" alt="GitHub stars"></a>
+<img src="https://komarev.com/ghpvc/?username=harini20070-cloud&style=for-the-badge&color=B85C82&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
 
@@ -56,7 +56,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=harini20070-cloud&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=9B728A&currStreakNum=9B728A&sideNums=9B728A" alt="Harini's GitHub contribution streak" width="70%">
+<img src="https://streak-stats.demolab.com?user=harini20070-cloud&theme=transparent&hide_border=true&ring=B87899&fire=B85C82&currStreakLabel=B87899&sideLabels=CBAFC0&dates=766B75&currStreakNum=514650&sideNums=514650" alt="Harini's GitHub contribution streak" width="70%">
 
 <br><br>
 
@@ -90,8 +90,8 @@
 
 <div align="center">
 
-<a href="https://github.com/harini20070-cloud"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20journey-2B1B27?style=for-the-badge&logo=github&logoColor=F8BBD0" alt="Follow Harini on GitHub"></a>
-<a href="mailto:harini20070@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-F8BBD0?style=for-the-badge&logo=gmail&logoColor=2B1B27" alt="Email Harini"></a>
+<a href="https://github.com/harini20070-cloud"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20journey-342A33?style=for-the-badge&logo=github&logoColor=E8DDE5" alt="Follow Harini on GitHub"></a>
+<a href="mailto:harini20070@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-E8DDE5?style=for-the-badge&logo=gmail&logoColor=342A33" alt="Email Harini"></a>
 
 <sub>More ways to connect will be added soon.</sub>
 
@@ -103,6 +103,6 @@
 
 ### Thanks for visiting my little corner of GitHub 💗
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" alt="Pink waving footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C47C9D,50:E8DDE5,100:B87899&height=120&section=footer" alt="Pink waving footer" width="100%">
 
 </div>
