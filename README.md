@@ -91,6 +91,7 @@
 <div align="center">
 
 <a href="https://github.com/harini20070-cloud"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20journey-2B1B27?style=for-the-badge&logo=github&logoColor=F8BBD0" alt="Follow Harini on GitHub"></a>
+<a href="mailto:harini20070@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-F8BBD0?style=for-the-badge&logo=gmail&logoColor=2B1B27" alt="Email Harini"></a>
 
 <sub>More ways to connect will be added soon.</sub>
 
