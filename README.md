@@ -57,13 +57,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">💜 Lumora AI</h3>
+      <h3 align="center"><a href="https://github.com/harini20070-cloud/lumora-ai">💜 Lumora AI</a></h3>
       <p align="center"><strong>AI-powered universal learning platform · In development</strong></p>
       <p>A multilingual learning platform concept bringing subjects, study resources, and AI learning support into one experience. The initial website interface is ready; core learning features are in progress.</p>
       <p><strong>Planned features</strong><br>📚 Multiple learning categories<br>🤖 AI learning assistance<br>🌐 Multilingual learning<br>📝 Study and exam preparation<br>🎯 Personalised learning</p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">💸 AI Expense Tracker</h3>
+      <h3 align="center"><a href="https://github.com/harini20070-cloud/ai-expense-tracker">💸 AI Expense Tracker</a></h3>
       <p align="center"><strong>AI-powered personal finance web application</strong></p>
       <p>A web app for tracking expenses, managing finances, and understanding spending patterns through an interactive dashboard.</p>
       <p><strong>Key features</strong><br>🔐 User login and authentication<br>📊 Interactive dashboard<br>💸 Expense tracking and management<br>📈 Visual data analytics<br>🤖 AI-powered financial insights</p>
