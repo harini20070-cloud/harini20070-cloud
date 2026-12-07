@@ -1,6 +1,6 @@
 <!-- Profile README for @harini20070-cloud -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:241224,50:8F4975,100:EF93C4&height=210&section=header&text=Harini&fontSize=68&fontColor=FFFFFF&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:241224%2C50:8F4975%2C100:EF93C4&height=210&section=header&text=Harini&fontSize=68&fontColor=FFFFFF&animation=fadeIn">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF1F7,50:F8BBD0,100:EF93C4&height=210&section=header&text=Harini&fontSize=68&fontColor=7C2850&animation=fadeIn" alt="Harini's pink profile banner" width="100%">
 </picture>
 
@@ -70,12 +70,14 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harini20070-cloud/harini20070-cloud/output/github-contribution-grid-snake.svg" alt="Harini's animated GitHub contribution snake" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harini20070-cloud/harini20070-cloud/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/harini20070-cloud/harini20070-cloud/output/github-contribution-grid-snake.svg" alt="Harini's animated GitHub contribution snake" width="100%">
+</picture>
 
 </div>
 
-<!-- To enable the snake, add a GitHub Actions workflow using Platane/snk.
-     The workflow should generate github-contribution-grid-snake.svg and publish it to the output branch. -->
+<!-- Generated automatically by .github/workflows/profile-snake.yml. -->
 
 ---
 
