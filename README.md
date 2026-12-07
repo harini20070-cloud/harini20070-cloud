@@ -60,7 +60,8 @@
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harini20070-cloud&bg_color=ffffff00&color=9B537B&line=FF69B4&point=EF93C4&area=true&area_color=F8BBD0&hide_border=true" alt="Harini's GitHub activity graph" width="95%">
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
 
 </div>
 
