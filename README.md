@@ -1,1 +1,100 @@
-# harini123
+<!-- Profile README for @harini20070-cloud -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:241224,50:8F4975,100:EF93C4&height=210&section=header&text=Harini&fontSize=68&fontColor=FFFFFF&animation=fadeIn">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF1F7,50:F8BBD0,100:EF93C4&height=210&section=header&text=Harini&fontSize=68&fontColor=7C2850&animation=fadeIn" alt="Harini's pink profile banner" width="100%">
+</picture>
+
+<div align="center">
+
+# Hey there, I'm Harini 👋
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=EF93C4&center=true&vCenter=true&width=620&lines=Welcome+to+my+GitHub;I%27m+starting+my+coding+journey;Learning+something+new+every+day" alt="Welcome to my GitHub; starting my coding journey; learning something new every day"></a>
+
+<br>
+
+<a href="https://github.com/harini20070-cloud"><img src="https://img.shields.io/github/followers/harini20070-cloud?label=Followers&style=for-the-badge&color=EF93C4&labelColor=2B1B27" alt="GitHub followers"></a>
+<a href="https://github.com/harini20070-cloud?tab=repositories"><img src="https://img.shields.io/github/stars/harini20070-cloud?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=F8BBD0&labelColor=2B1B27" alt="GitHub stars"></a>
+<img src="https://komarev.com/ghpvc/?username=harini20070-cloud&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile views">
+
+</div>
+
+---
+
+## <div align="center">🌷 About Me</div>
+
+<table>
+  <tr>
+    <td width="65%" valign="middle">
+      <p>Hi! I'm <strong>Harini</strong>, and I'm just getting started with GitHub and coding.</p>
+      <p>I'm learning step by step, exploring how people build projects, share ideas, and grow together as a developer community.</p>
+      <p>🌱 Currently learning: <strong>GitHub, Markdown, and programming basics</strong><br>
+      💡 Interested in: <strong>technology and creative projects</strong><br>
+      🎯 My goal: <strong>keep learning and publish my first projects</strong><br>
+      ✨ Fun fact: <strong>this is my first step into the world of open source!</strong></p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://github.com/harini20070-cloud.png" width="220" alt="Harini's GitHub avatar" style="border-radius:50%">
+    </td>
+  </tr>
+</table>
+
+---
+
+## <div align="center">🧰 Things I'm Exploring</div>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=github,git,markdown,vscode,html,css&theme=light" alt="GitHub, Git, Markdown, VS Code, HTML, and CSS">
+
+<sub>Learning one step at a time — more skills coming soon!</sub>
+
+</div>
+
+---
+
+## <div align="center">📈 My GitHub Activity</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=harini20070-cloud&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=9B728A&currStreakNum=9B728A&sideNums=9B728A" alt="Harini's GitHub contribution streak" width="70%">
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harini20070-cloud&bg_color=ffffff00&color=9B537B&line=FF69B4&point=EF93C4&area=true&area_color=F8BBD0&hide_border=true" alt="Harini's GitHub activity graph" width="95%">
+
+</div>
+
+---
+
+## <div align="center">🐍 Contribution Snake</div>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/harini20070-cloud/harini20070-cloud/output/github-contribution-grid-snake.svg" alt="Harini's animated GitHub contribution snake" width="100%">
+
+</div>
+
+<!-- To enable the snake, add a GitHub Actions workflow using Platane/snk.
+     The workflow should generate github-contribution-grid-snake.svg and publish it to the output branch. -->
+
+---
+
+## <div align="center">💌 Connect</div>
+
+<div align="center">
+
+<a href="https://github.com/harini20070-cloud"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20journey-2B1B27?style=for-the-badge&logo=github&logoColor=F8BBD0" alt="Follow Harini on GitHub"></a>
+
+<sub>More ways to connect will be added soon.</sub>
+
+</div>
+
+<br>
+
+<div align="center">
+
+### Thanks for visiting my little corner of GitHub 💗
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" alt="Pink waving footer" width="100%">
+
+</div>
